@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morpion</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <h1>Morpion</h1>
+
+  <section id="accueil">
+    <p>Choisissez un mode de jeu</p>
+    <button class="principal" data-mode="duo">Deux joueurs</button>
+    <button data-mode="ordi">Contre l’ordinateur (vous jouez X)</button>
+  </section>
+
+  <section id="jeu" hidden>
+    <p id="message" role="status" aria-live="polite"></p>
+    <div id="grille" role="group" aria-label="Grille de morpion"></div>
+    <p id="scores"></p>
+    <button class="principal" id="manche">Nouvelle manche</button>
+    <button id="raz">Remettre à zéro</button>
+    <button id="retour">Changer de mode</button>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
